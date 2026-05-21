@@ -1,0 +1,15 @@
+{
+  "name": "assg-1",
+  "version": "1.0.0",
+  "description": "REST API Todo Application",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "keywords": [],
+  "author": "Mounika Korrakuti",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
